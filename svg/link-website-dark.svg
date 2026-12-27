@@ -173,7 +173,7 @@
 			gap: 3px;
 		}
 		.link__label {
-			animation-delay: 4.26034366819378s;
+			animation-delay: 6.592892732649267s;
 		}
 		.link__arrow {
 			font-size: 0.75em;
@@ -183,7 +183,7 @@
 			animation-duration: 5s;
 			animation-timing-function: ease-in-out;
 			animation-iteration-count: infinite;
-			animation-delay: 3.2617990124539133s;
+			animation-delay: 0.8549413915485549s;
 		}
 
 		@keyframes rotate {
