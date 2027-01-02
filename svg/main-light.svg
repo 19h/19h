@@ -411,8 +411,8 @@
 				<div class="years" style="--w: 3562; --h: 169;">
 					
 						<div class="year year--0" style="--w: 24; --h: 169;">
-							<div class="year__days"><div class="dot dot--4" style="--dot-i: 0;"></div></div>
-							<div class="year__label label"><span>Jan 1, 2027</span></div>
+							<div class="year__days"><div class="dot dot--1" style="--dot-i: 0;"></div><div class="dot dot--4" style="--dot-i: 1;"></div></div>
+							<div class="year__label label"><span>Jan 2, 2027</span></div>
 						</div>
 					
 						<div class="year year--1" style="--w: 1764; --h: 169;">
